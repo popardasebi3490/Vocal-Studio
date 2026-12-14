@@ -1,0 +1,8 @@
+pygame
+sounddevice
+soundfile
+numpy
+librosa
+pedalboard
+demucs
+openai-whisper
